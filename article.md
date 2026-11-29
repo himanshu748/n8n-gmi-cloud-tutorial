@@ -23,7 +23,7 @@ A manual-trigger workflow with three moving parts:
 
 The task I gave it: work out the cost of 17 USB cables at $43 each, add a $128 shipping fee, and say whether the total is even or odd. That's two calculator calls and a final answer.
 
-You'll need a self-hosted n8n instance (or n8n Cloud, now that the package is on npm) and an API key from [console.gmicloud.ai](https://console.gmicloud.ai).
+You'll need a self-hosted n8n instance with community nodes enabled and a GMI Cloud API key.
 
 ## 1. Install n8n-nodes-gmicloud
 
